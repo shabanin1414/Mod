@@ -5,7 +5,7 @@ clientSideOnly=true
 
 [[mods]]
 modId="servermanager"
-version="1.0.0"
+version="1.0.1"
 displayName="Server Manager"
 description="Quick join buttons and notes for your servers"
 

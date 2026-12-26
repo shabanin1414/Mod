@@ -22,6 +22,8 @@ public final class MenuButtons {
         event.addListener(Button.builder(Component.literal("★ Серверы"),
                         b -> Minecraft.getInstance().setScreen(new ServerListScreen(screen)))
                 .bounds(6, 6, width, 20).build());
+        ServerManagerMod.LOGGER.info("[servermanager] кнопка добавлена в главное меню ({}x{})",
+                screen.width, screen.height);
 
         int y = 30;
         int shown = 0;
