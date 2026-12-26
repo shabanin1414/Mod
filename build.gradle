@@ -3,7 +3,7 @@ plugins {
     id 'net.minecraftforge.gradle' version '[7.0.3,8)'
 }
 
-version = '1.0.1'
+version = '1.0.2'
 group = 'com.shabanin.servermanager'
 base { archivesName = 'servermanager-forge-1.21.11' }
 
